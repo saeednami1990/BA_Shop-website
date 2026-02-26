@@ -1,49 +1,55 @@
 @font-face {
-    font-family: 'Myfont-n';
-    src: url(../Font/IRANSansXFaNum-Light.ttf)
+    font-family: "Myfont-n";
+    src: url(../Font/IRANSansXFaNum-Light.ttf);
 }
 @font-face {
-    font-family:'Myfont-b' ;
+    font-family: "Myfont-b";
     src: url(../Font/IRANSansXFaNum-Bold.ttf);
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Myfont-b',sans-serif;
+    font-family: "Myfont-b", sans-serif;
     text-decoration: none;
     direction: rtl;
 }
+
+:root {
+    --wcolor: #fff;
+    --DigiColor: #ed0c40;
+    --dark: #333;
+    --gray: #999;
+}
 body {
-    color:#333;
+    color: #333;
     background-image: url(../Images/BA\ background-02.jpg);
     background-size: contain;
-   
 }
-header { 
+header {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     padding: 25px 9%;
-    background: #fff;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+    background: var(--wcolor);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 99;
 }
 .logo {
-    color: #333;
+    color:var(--gray);
     font-size: 30px;
     font-weight: 600;
 }
 
-.logo img{
+.logo img {
     width: 50px;
 }
-header img { 
+header img {
     width: 40px;
 }
 .my_company {
@@ -60,7 +66,7 @@ h2 {
     display: flex;
     font-size: 40px;
     cursor: pointer;
-    color: #333;
+    color:var(--dark);
 }
 
 #cart-icon .cart-item-count {
@@ -69,37 +75,34 @@ h2 {
     right: -6px;
     width: 20px;
     height: 20px;
-    background: #ed0c40;
+    background: var(--DigiColor);
     border-radius: 50%;
     font-size: 12px;
-    color:#fff;
+    color: var(--wcolor);
     display: flex;
     justify-content: center;
     align-items: center;
     visibility: hidden;
 }
-.shop{
+.shop {
     padding: 100px 9% 30px;
 }
 
 .product-box {
-
-    background-color: #fff;
+    background-color: var(--wcolor);
     border-radius: 15px;
 }
 .product-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 30px;
     margin-top: 40px;
-
 }
 .product-box .img-box {
     display: flex;
     border-radius: 10px;
     overflow: hidden;
-    padding:15px;
-    
+    padding: 15px;
 }
 .img-box {
     transition: 0.3s;
@@ -113,13 +116,10 @@ h2 {
 .img-box:hover {
     transform: scale(1.1);
     border-radius: 10px;
-
 }
 .product-box .product-tilte {
     font-size: 12px;
     margin-top: 10px;
-    
-   
 }
 .product-box .price-and-cart {
     display: flex;
@@ -133,28 +133,28 @@ h2 {
 }
 .price-and-cart .add-cart {
     padding: 10px;
-    background: #ed0c40;
+    background: var(--DigiColor);
     border-radius: 6px;
     font-size: 20px;
-    color: #fff;
+    color: var(--wcolor);
     cursor: pointer;
 }
 
-.cart{
+.cart {
     position: fixed;
     top: 0;
     right: -100%;
     width: 360px;
     height: 100%;
-    background:#fff;
-    box-shadow: -2px 0 10px rgba(0,0, 0, 0.1);
+    background: var(--wcolor);
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
     padding: 65px 20px 40px;
     z-index: 100;
     overflow: auto;
     transition: 0.5s;
 }
-.cart.active{
-     right: 0;
+.cart.active {
+    right: 0;
 }
 .cart-title {
     text-align: center;
@@ -180,7 +180,6 @@ h2 {
 .cart-product-title {
     font-size: 14px;
     line-height: 1;
-   
 }
 .cart-price {
     font-weight: 300;
@@ -188,8 +187,8 @@ h2 {
 .cart-quantity {
     display: flex;
     width: 100px;
-    border: 1px solid #999;
-    border-radius: 6px; 
+    border: 1px solid var(--gray);
+    border-radius: 6px;
 }
 .cart-quantity button {
     background: transparent;
@@ -199,35 +198,33 @@ h2 {
     cursor: pointer;
 }
 .cart-quantity #decrement {
-color: #999;
+    color:var(--gray);
 }
-.cart-quantity .number{
+.cart-quantity .number {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 40px;
-    border-left: 1px solid #999;
-    border-right: 1px solid #999;
+    border-left: 1px solid var(--gray);
+    border-right: 1px solid var(--gray);
     cursor: default;
 }
 .cart-remove {
     font-size: 25px;
     cursor: pointer;
-    color: #ed0c40;
+    color:var(--DigiColor);
 }
 .total {
     display: flex;
     justify-content: flex-end;
-    align-items:center;
-    border-top: 1px solid #333;
+    align-items: center;
+    border-top: 1px solid var(--dark);
     margin-top: 20px;
     font-size: 18px;
 }
 .total-title {
     padding: 40px;
 }
-
-
 
 .total-price {
     margin-left: 10px;
@@ -236,11 +233,11 @@ color: #999;
 .btn-buy {
     display: block;
     padding: 10px 70px;
-    background: #ed0c40;
+    background: var(--DigiColor);
     border: none;
     border-radius: 6px;
     font-size: 16px;
-    color:#fff;
+    color: var(--wcolor);
     margin: 20px auto 0;
     cursor: pointer;
 }
@@ -251,4 +248,3 @@ color: #999;
     font-size: 35px;
     cursor: pointer;
 }
-

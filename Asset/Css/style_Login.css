@@ -6,6 +6,10 @@
     font-family:'Myfont-b' ;
     src: url(../Font/IRANSansXFaNum-Bold.ttf);
 }
+:root {
+    --wcolor:#fff;
+    --DigiColor:#ed0c40;
+}
 body {
   font-family: Myfont-n;
   background:url(../Images/Login_BG.jpg);
@@ -15,7 +19,7 @@ body {
 .login-box {
   width: 330px;
   margin: 90px auto;
-  background: #fff;
+  background:var(--wcolor);
   padding: 40px;
   border-radius: 8px;
    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
@@ -39,7 +43,7 @@ input ,button {
 }
 
 .btn{
-    background-color: #ed0c40;
+    background-color:var(--DigiColor);
     border: none;
     color: #fff;
     padding: 20px;
