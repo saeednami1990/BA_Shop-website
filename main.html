@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="fa">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BA_Shop</title>
+        <link rel="stylesheet" href="./Asset/Css/style_Shop.css" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="#">
+                <img src="./Asset/Images/Logo_New(EN).png" alt="" />
+            </a>
+            <a href="#" class="my_company">فروشگاه محصولات ب.آ</a>
+            <div id="cart-icon">
+                <i class="ri-shopping-bag-4-line"></i>
+                <span class="cart-item-count"></span>
+            </div>
+        </header>
+
+        <div class="cart">
+            <h2 class="cart-title">سبد خرید شما</h2>
+            <div class="cart-content">
+                <!-- <div class="cart-box">
+                    <img src="Images/P01.jpg" class="cart-img">
+                    <div class="cart-detail">
+                        <h2 class="cart-product-title">ناگت مرغ 950 گرمی</h2>
+                        <span class="cart-price">250,000</span>
+                        <div class="cart-quantity">
+                            <button id="decrement">-</button>
+                            <span class="number">1</span>
+                            <button id="increment">+</button>
+                        </div>
+                    </div>
+                    <i class="ri-delete-bin-line cart-remove"></i>
+                </div> -->
+            </div> 
+            <div class="total">
+                <div class="total-title">جمع سبد : </div>
+                <div class="total-price">0</div>
+            </div>
+            <button class="btn-buy">ثبت و ادامه خرید</button>
+            <i class="ri-close-line" id="cart-close"></i>
+        </div>
+
+
+        <section class="shop">
+            <!-- <h1 class="section-title">shop products</h1> -->
+            <div class="product-content">
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P01.jpg" />
+                    </div>
+                    <h2 class="product-title">ناگت مرغ 950 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">250,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P02.jpg" />
+                    </div>
+                    <h2 class="product-title">ناگت مرغ و پنیر 950 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">390,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P03.jpg" />
+                    </div>
+                    <h2 class="product-title">ناگت مرغ و قارچ 950 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">420,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P04.jpg" />
+                    </div>
+                    <h2 class="product-title">بال و کتف زعفرانی 800 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">480,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P05.jpg" />
+                    </div>
+                    <h2 class="product-title">کراکت سیب زمینی 350 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">220,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P06.jpg" />
+                    </div>
+                    <h2 class="product-title">گوشت کباب کوبیده 800 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">450,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P07.jpg" />
+                    </div>
+                    <h2 class="product-title">شامی کباب گوشت 450 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">270,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P08.jpg" />
+                    </div>
+                    <h2 class="product-title">سیب زمینی تنوری 950 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">180,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P09.jpg" />
+                    </div>
+                    <h2 class="product-title">پیاز حلقه ای 250 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">320,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P10.jpg" />
+                    </div>
+                    <h2 class="product-title">جوجه کباب زعفرانی 800 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">410,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P11.jpg" />
+                    </div>
+                    <h2 class="product-title">بوفالووینگز 450 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">390,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P12.jpg" />
+                    </div>
+                    <h2 class="product-title">نان پیتزا 4 عددی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">130,000 تومانی</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P13.jpg" />
+                    </div>
+                    <h2 class="product-title">کباب لقمه ای گوشت %70  </h2>
+                    <div class="price-and-cart">
+                        <span class="price">290,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P14.jpg" />
+                    </div>
+                    <h2 class="product-title">کوکو سبزی 6 عددی </h2>
+                    <div class="price-and-cart">
+                        <span class="price">170,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P15.jpg" />
+                    </div>
+                    <h2 class="product-title">کوکو سیب زمینی 6 عددی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">150,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P16.jpg" />
+                    </div>
+                    <h2 class="product-title">همبرگر گوشت %60 </h2>
+                    <div class="price-and-cart">
+                        <span class="price">210,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P17.jpg" />
+                    </div>
+                    <h2 class="product-title">همبرگر گوشت %90</h2>
+                    <div class="price-and-cart">
+                        <span class="price">350,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P18.jpg" />
+                    </div>
+                    <h2 class="product-title">مرغ کنتاکی 450 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">430,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P19.jpg" />
+                    </div>
+                    <h2 class="product-title">سیب زمینی سرخ شده</h2>
+                    <div class="price-and-cart">
+                        <span class="price">470,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P20.jpg" />
+                    </div>
+                    <h2 class="product-title">سبزی منجمد شوید 400 گرمی </h2>
+                    <div class="price-and-cart">
+                        <span class="price">90,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P21.jpg" />
+                    </div>
+                    <h2 class="product-title">فیله مرغ سوخاری یک کیلوگرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">560,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P22.jpg" />
+                    </div>
+                    <h2 class="product-title">کراکت مرغ و پنیر یک کیلوگرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">250,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P23.jpg" />
+                    </div>
+                    <h2 class="product-title">برگر مرغ 70% 8عددی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">260,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P24.jpg" />
+                    </div>
+                    <h2 class="product-title">باقلا سبز منجمد 400 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">170,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P25.jpg" />
+                    </div>
+                    <h2 class="product-title">بارتا (لقمه مرغ و پنیر)</h2>
+                    <div class="price-and-cart">
+                        <span class="price">360,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P26.jpg" />
+                    </div>
+                    <h2 class="product-title">ذرت شیرین منجمد 400 گرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">150,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P27.jpg" />
+                    </div>
+                    <h2 class="product-title">کتلت گوشت قرمز %40</h2>
+                    <div class="price-and-cart">
+                        <span class="price">110,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P28.jpg" />
+                    </div>
+                    <h2 class="product-title">کوردن بلو یک کیلوگرمی</h2>
+                    <div class="price-and-cart">
+                        <span class="price">340,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+
+                <div class="product-box">
+                    <div class="img-box">
+                        <img src="./Asset/Images/P29.jpg" />
+                    </div>
+                    <h2 class="product-title">همبرگر ذغالی گوشت %75</h2>
+                    <div class="price-and-cart">
+                        <span class="price">160,000 تومان</span>
+                        <i class="ri-shopping-bag-4-line add-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script src="./Asset/Js/script_Shop.js"></script>
+    </body>
+</html>

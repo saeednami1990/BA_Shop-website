@@ -1,0 +1,66 @@
+@font-face {
+    font-family: 'Myfont-n';
+    src: url(../Font/IRANSansXFaNum-Light.ttf)
+}
+@font-face {
+    font-family:'Myfont-b' ;
+    src: url(../Font/IRANSansXFaNum-Bold.ttf);
+}
+body {
+  font-family: Myfont-n;
+  background:url(../Images/Login_BG.jpg);
+  background-size: cover;
+  direction: rtl;
+}
+.login-box {
+  width: 330px;
+  margin: 90px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+
+}
+.mylogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    
+}
+input ,button {
+    width:310px;
+    margin-top:20px;
+    padding: 10px;
+    font-family: Myfont-n;
+    border: 1px solid rgb(190, 188, 188);
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn{
+    background-color: #ed0c40;
+    border: none;
+    color: #fff;
+    padding: 20px;
+    width: 330px;
+    margin-top: 30px;
+    cursor: pointer;
+    font-size: 18px;
+
+}
+button:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 12px;
+    font-family: Myfont-n;
+}
+
+h3{
+    text-align: center;
+    font-family: Myfont-n;
+}
